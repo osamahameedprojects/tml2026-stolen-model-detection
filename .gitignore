@@ -1,0 +1,9 @@
+*.safetensors
+*.pt
+*.pth
+cifar100_data/
+suspect_models/
+target_model/
+__pycache__/
+*.pyc
+.DS_Store
